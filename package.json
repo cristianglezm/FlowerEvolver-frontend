@@ -37,7 +37,7 @@
     },
     "devDependencies": {
         "@eslint/js": "^10.0.1",
-        "@pinia/testing": "^2.0.1",
+        "@pinia/testing": "^2.0.2",
         "@playwright/test": "^1.65.0",
         "@vitejs/plugin-vue": "^6.0.10",
         "@vitest/ui": "^5.0.5",
